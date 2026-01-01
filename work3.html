@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>文字雨</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body class="page wide">
+    <header class="topbar">
+      <div class="topbar__inner">
+        <a class="brand" href="./index.html">
+          <img
+            class="brand__logo"
+            src="https://upload.wikimedia.org/wikipedia/zh/thumb/5/59/Shih_Chien_University_logo.svg/800px-Shih_Chien_University_logo.svg.png"
+            alt="Shih Chien University logo"
+          />
+          <span class="brand__text">實踐大學</span>
+        </a>
+
+        <nav class="nav">
+          <a class="nav__link" href="./work1.html">文字雨</a>
+          <a class="nav__link" href="./work2.html">煙火</a>
+          <a class="nav__link" href="./work3.html">眼睛</a>
+        </nav>
+
+        <div class="social">
+          <a class="icon-btn" href="https://x.com/yp_hsxp_?s=21" target="_blank" rel="noopener">
+            <img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/x-social-media-logo-icon.png" alt="X" />
+          </a>
+          <a class="icon-btn" href="https://www.instagram.com" target="_blank" rel="noopener">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1920px-Instagram_logo_2016.svg.png" alt="Instagram" />
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <body class="page wide">
+    <main class="work-main">
+        <div class="work-canvas" id="work-3"></div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.4/lib/p5.min.js"></script>
+    <script>
+        window.P5_MOUNT_ID = "work-3";
+    </script>
+    <script src="./sketch3.js"></script>
+    </body>
+</html>
